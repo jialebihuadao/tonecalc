@@ -1,0 +1,12 @@
+[project]
+name = "tonecalc"
+version = "1.0.0"
+description = "音乐计算器：常驻计算 + 弹琴发声"
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.4",
+    "pygame==2.6.1",
+]
+
+# 走路线 B（flet build windows）时，在这里补 [tool.flet] 配置。
+# 走路线 A（flet pack）不需要本文件的任何字段，留作项目元数据。
